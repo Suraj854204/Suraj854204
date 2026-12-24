@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b3a6e,100:0891b2&height=220&section=header&text=Suraj%20Kumar%20Singh&fontSize=46&fontColor=f8fafc&fontAlignY=38&animation=fadeIn&desc=Backend-Focused%20Software%20Engineer%20%C2%B7%20Cloud%20%C2%B7%20Applied%20AI&descAlignY=60&descSize=16&descColor=bae6fd" width="100%" alt="Suraj Kumar Singh: Backend-Focused Software Engineer, Cloud and Applied AI"/>
 
 <a href="https://github.com/Suraj854204">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=540&height=50&lines=Building+multi-tenant+AI+platforms+on+AWS;RAG+%C2%B7+Semantic+Caching+%C2%B7+Kafka+%C2%B7+Terraform;Qwen3-4B+on+a+Snapdragon+NPU;ICPC+2026+Global+Rank+1025;Open+to+entry-level+SWE+roles+%26+internships;Noida+%C2%B7+Bengaluru+%C2%B7+Gurugram+%C2%B7+Pune+%C2%B7+Hyderabad" alt="Typing animation: building multi-tenant AI platforms, RAG, Kafka, Terraform, open to entry-level roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=540&height=50&lines=Full+Stack+Developer+Intern+%40+WaruWenJo;Product+Engineering+Intern+%40+Mantra4Change;Building+multi-tenant+platforms;RAG+%C2%B7+Semantic+Caching+%C2%B7+Kafka+%C2%B7+Terraform;Qwen3-4B+on+a+Snapdragon+NPU;ICPC+2026+Global+Rank+1025;2027+graduate+%C2%B7+Open+to+SDE-1+roles;Noida+%C2%B7+Bengaluru+%C2%B7+Gurugram+%C2%B7+Pune+%C2%B7+Hyderabad" alt="Typing animation: building multi-tenant AI platforms, RAG, Kafka, Terraform, open to entry-level roles"/>
 </a>
 
 <br/>
@@ -12,11 +12,11 @@
 <a href="mailto:surajkumar854000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://leetcode.com/CodeSurajX"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://suraj-portfolio-omega-five.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://ai-code-companion-v1-web-app.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
+<a href="https://payflow-five-nu.vercel.app/"><img src="https://img.shields.io/badge/VetanPlus-Live%20Demo-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="VetanPlus live demo"/></a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20ENTRY--LEVEL%20%26%20INTERNSHIPS-22c55e?style=flat-square&labelColor=0f172a" alt="Status: open to entry-level roles and internships"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20SDE--1%20ROLES%20%C2%B7%202027-22c55e?style=flat-square&labelColor=0f172a" alt="Status: open to SDE-1 roles, 2027"/>
 <img src="https://img.shields.io/badge/Based%20in-Lucknow%2C%20India-0b3a6e?style=flat-square&labelColor=0f172a" alt="Based in Lucknow, India"/>
 <img src="https://img.shields.io/badge/B.Tech%20CSE-2027-0891b2?style=flat-square&labelColor=0f172a" alt="B.Tech CSE 2027"/>
 <img src="https://img.shields.io/github/followers/Suraj854204?style=flat-square&logo=github&label=Followers&color=0891b2&labelColor=0f172a" alt="GitHub followers"/>
@@ -27,130 +27,137 @@
 
 ## 🧭 Recruiter TL;DR (30 seconds)
 
-**What I do.** Backend-first engineer who ships end to end: API design, event-driven pipelines, tenant-safe data models, cloud infrastructure as code, and applied AI (RAG, caching, on-device inference).
+**Backend-focused full-stack engineer, B.Tech CSE 2027**, currently interning at two places and building production-style multi-tenant systems with security, testing and applied AI.
 
-**What I've shipped**
-
-- Multi-tenant AI support platform on AWS, fully Terraform-provisioned
-- 5-service microservices job portal with Kafka and Redis
-- On-device AI code reviewer where zero source code leaves the machine
-
-**Proof**
-
-- 🏆 ICPC 2026 Online Challenge 1: Global Rank **1025**
-- 🧠 **2,000+** problems solved across 4 platforms
-- 📈 LeetCode contest rank **874** of 27,000+ participants
-- 📊 Naukri Young Turks: **96.83** percentile
-- 🥉 College hackathon: **3rd place**
-
-**Looking for.** Entry-level SWE, Backend and Full-Stack roles, plus internships, at startup and product teams. Graduating **2027**.
-
-**Preferred cities.** Noida · Bengaluru · Gurugram · Pune · Hyderabad (also open to Ghaziabad and Remote)
-
-<div align="center">
-
-[**📬 Email me**](mailto:surajkumar854000@gmail.com) &nbsp;·&nbsp; [**💼 LinkedIn**](https://www.linkedin.com/in/suraj-singh-b0962830a) &nbsp;·&nbsp; [**🌐 Portfolio**](https://suraj-portfolio-omega-five.vercel.app/) &nbsp;·&nbsp; [**🚀 Live demo**](https://ai-code-companion-v1-web-app.vercel.app/) &nbsp;·&nbsp; [**📂 Repositories**](https://github.com/Suraj854204?tab=repositories)
-
-</div>
-
----
-
-## 🎛️ Command center
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ICPC_2026-Global_Rank_1025-0891b2?style=for-the-badge&labelColor=0f172a" alt="ICPC 2026 Global Rank 1025"/>
-<img src="https://img.shields.io/badge/LeetCode-Contest_Rank_874-FFA116?style=for-the-badge&labelColor=0f172a" alt="LeetCode contest rank 874"/>
-<img src="https://img.shields.io/badge/Solved-2000%2B_Problems-22c55e?style=for-the-badge&labelColor=0f172a" alt="2000 plus problems solved"/>
-<img src="https://img.shields.io/badge/Naukri_Young_Turks-96.83_Percentile-8b5cf6?style=for-the-badge&labelColor=0f172a" alt="Naukri Young Turks 96.83 percentile"/>
-<img src="https://img.shields.io/badge/Hackathon-3rd_Place-f59e0b?style=for-the-badge&labelColor=0f172a" alt="Hackathon 3rd place"/>
-<img src="https://img.shields.io/badge/CodeChef-1640-5b4638?style=for-the-badge&labelColor=0f172a" alt="CodeChef 1640"/>
-<img src="https://img.shields.io/badge/Codeforces-1200-1f8acb?style=for-the-badge&labelColor=0f172a" alt="Codeforces 1200"/>
-<img src="https://img.shields.io/badge/Infra-AWS_%2B_Terraform-FF9900?style=for-the-badge&labelColor=0f172a" alt="AWS and Terraform"/>
-<img src="https://img.shields.io/badge/On--device_AI-Qwen3--4B_on_Snapdragon_NPU-3253DC?style=for-the-badge&labelColor=0f172a" alt="Qwen3-4B on Snapdragon NPU"/>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Suraj854204&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0d1117">
-  <img src="https://github-readme-stats.vercel.app/api?username=Suraj854204&show_icons=true&theme=default&hide_border=true&include_all_commits=true" width="400" alt="GitHub stats"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Suraj854204&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suraj854204&layout=compact&theme=default&hide_border=true&langs_count=8" width="400" alt="Top languages"/>
-</picture>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/CodeSurajX?theme=dark&font=JetBrains%20Mono&ext=heatmap">
-  <img src="https://leetcard.jacoblin.cool/CodeSurajX?theme=light&font=JetBrains%20Mono&ext=heatmap" width="600" alt="LeetCode stats"/>
-</picture>
-
-</div>
-
-### 🏟️ Competitive programming scoreboard
-
-| Contest / platform | Result |
+| | |
 |:--|:--|
-| **ICPC 2026 Online Challenge 1** (powered by Huawei) | Global Rank **1025** |
-| **LeetCode** | Contest Global Rank **874** among 27,000+ participants |
-| **Codeforces** | Rating **1200** |
-| **CodeChef** | DSA Rating **1640** |
-| **Naukri Campus Codequezt #31** | Rank **#441** among 14,000+ participants |
-| **Pardis Technology Olympics 2026** (Tehran) | Rank **#45** of 1,065 in the Algorithm Track qualifier |
-| **Naukri Young Turks 2025** | **96.83 percentile** nationwide |
-| **College hackathon** | 🥉 **3rd place**: Image-Provenance Utility using cryptographic signatures |
+| 💼 **Now** | Full Stack Developer Intern at **WaruWenJo** · Full-Stack Product Engineering Intern at **Mantra4Change** |
+| 🚀 **Flagship** | [**VetanPlus**](https://github.com/Suraj854204/VetanPlus): Indian payroll and HR platform · 68 tables with row-level security · 1,100+ tests |
+| 🏆 **Problem solving** | ICPC 2026 Online Challenge 1 Global Rank **1025** · **2,000+** problems across 4 platforms |
+| 🎯 **Looking for** | SDE-1 / Backend / Full-Stack roles (2027) and internships |
+| 📍 **Cities** | Noida · Bengaluru · Gurugram · Pune · Hyderabad · Remote |
+
+<div align="center">
+
+[**📬 Email**](mailto:surajkumar854000@gmail.com) &nbsp;·&nbsp; [**💼 LinkedIn**](https://www.linkedin.com/in/suraj-singh-b0962830a) &nbsp;·&nbsp; [**🌐 Portfolio**](https://suraj-portfolio-omega-five.vercel.app/) &nbsp;·&nbsp; [**📂 Repositories**](https://github.com/Suraj854204?tab=repositories)
+
+</div>
 
 ---
 
-## 👨‍💻 About me
+## 💼 Experience
 
-I'm a **software engineer who builds backend-first products** and pairs them with applied AI. I like systems that stay reliable under load: clean API contracts, event-driven pipelines, tenant-safe data models, and infrastructure that is reproducible from code.
+### Full Stack Developer Intern · WaruWenJo
+`Dec 2026 – Present`
 
-- 🔭 **Building:** multi-tenant AI platforms (RAG, semantic caching, agent workflows)
-- 🌱 **Learning:** system design, Kubernetes, cloud architecture at scale
-- 🎓 **Education:** B.Tech CSE, Ambalika Institute of Management and Technology (2023 to 2027)
-- 💼 **Experience:** Web Development Intern at Labmentix (Next.js, React, Tailwind)
-- 🎯 **Looking for:** **entry-level** Software Engineering, Backend and Full-Stack roles, and **internships**
-- 📍 **Preferred cities:** **Noida, Bengaluru, Gurugram, Pune, Hyderabad** (also Ghaziabad and Remote)
-- 🤝 **Open to:** open-source collaboration and hackathon teams
+- Upgrading production features on [waruwenjo.com](https://waruwenjo.com).
+- Architecting and integrating **SignuDoc**, a digital e-signature module inside the Medical CRM.
+- Migrating lead workflows to **Supabase PostgreSQL** with row-level security, Edge Functions and storage buckets.
+- Conducting functional, UI/UX and security QA audits.
 
-### 🧩 How I engineer
+### Full-Stack Product Engineering Intern · Mantra4Change (Tech Mantra)
+`Dec 2026 – Mar 2027 · Remote`
 
-```mermaid
-mindmap
-  root((Suraj))
-    Reliability
-      Idempotent consumers
-      Graceful fallbacks
-      Tenant isolation
-    Reproducibility
-      Terraform IaC
-      CI quality gates
-      OIDC deploys
-    Performance
-      Semantic caching
-      Async with Kafka
-      Redis hot paths
-    Privacy
-      On-device inference
-      Org-scoped vectors
-      Zero data egress
-```
+- Contributing to education and innovation-focused technology initiatives and feature engineering.
+- Researching **Small Language Model** fine-tuning (`LoRA`, `QLoRA`) and domain-specific dataset sourcing.
+
+### Web Development Intern · Labmentix
+`Aug 2025 – Nov 2025 · Remote`
+
+- Built and deployed a responsive, mobile-first landing page with Next.js, React and Tailwind CSS ([grinning.vercel.app](https://grinning.vercel.app)).
+- Handled component development and cross-device testing; joined Agile sprint ceremonies and peer code reviews.
+
+**Community:** organized coding and technical events with **100 to 200+ participants** as an Unstop Campus Ambassador and event lead. Ranked in the top 10% of my institute for coding and leadership.
 
 ---
 
 ## 🚀 Featured projects
 
-| Project | Domain and stack | Highlight |
+| Project | What it is | Highlight |
 |:--|:--|:--|
-| **Support SaaS** | Multi-tenant AI support · Next.js, Express, FastAPI, Java 21, AWS, Terraform | Semantic cache cuts LLM calls |
-| **CoderX** | On-device AI code review · Python, FastAPI, React Native, Qwen3-4B | Zero code leaves the machine |
-| **NextHire** | AI job portal · Next.js, Node, Kafka, Redis, PostgreSQL | 5 microservices and 4 AI tools |
-| [**AI Code Companion**](https://ai-code-companion-v1-web-app.vercel.app/) | Developer assistant · GitHub integration, AI review | Live demo |
+| [**VetanPlus**](https://github.com/Suraj854204/VetanPlus) | Payroll and HR SaaS | Maker-checker payroll, Postgres RLS, hash-chained audit |
+| **Support SaaS** | Multi-tenant AI support on AWS | Terraform, Kafka, Java semantic cache |
+| **CoderX** | On-device AI code review | Code never leaves the machine |
+| **NextHire** | AI job portal | 5 microservices, 4 AI tools |
+| [**AI Code Companion**](https://ai-code-companion-v1-web-app.vercel.app/) | Developer assistant | GitHub integration, AI review |
 
-### 1. Support SaaS: multi-tenant AI support platform
+### ⭐ 1. VetanPlus (VetanStack): payroll where machines prepare and humans approve
+
+<div align="center">
+
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Suraj854204/VetanPlus)
+[![Live demo](https://img.shields.io/badge/Live-Demo-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white)](https://payflow-five-nu.vercel.app/)
+[![Architecture](https://img.shields.io/badge/Docs-System%20Design-0891b2?style=for-the-badge)](https://github.com/Suraj854204/VetanPlus/blob/main/docs/SYSTEM-DESIGN.md)
+[![Security](https://img.shields.io/badge/Docs-Security-0f172a?style=for-the-badge)](https://github.com/Suraj854204/VetanPlus/blob/main/docs/SECURITY-ARCHITECTURE.md)
+
+</div>
+
+Statutory Indian payroll, attendance, leave, tax and compliance in one multi-tenant app, with an AI copilot that **proposes, never decides**.
+
+| 53 pages | 101 components | 33 server-action modules | 68 tables | 1,100+ tests |
+|:--:|:--:|:--:|:--:|:--:|
+
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/Suraj854204/VetanPlus/main/docs/screenshots/demo-dashboard.png" alt="VetanPlus company dashboard"/></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/Suraj854204/VetanPlus/main/docs/screenshots/tax-declarations.png" alt="VetanPlus old versus new tax regime comparison"/></td>
+</tr>
+</table>
+
+```mermaid
+flowchart LR
+    B["Browser / PWA"] --> M["Middleware<br/>nonce CSP"]
+    M --> APP["Next.js 15<br/>Server Actions"]
+    C["API clients"] --> V1["REST /api/v1"]
+    APP --> PG[("PostgreSQL 16<br/>RLS + pgvector")]
+    V1 --> PG
+    APP --> R[("Redis<br/>limits, pub/sub")]
+    APP --> AI["Gemini<br/>PII-masked chat"]
+    J["Inngest / cron"] --> PG
+    J --> W["Email and<br/>signed webhooks"]
+```
+
+**The guarded path for money**
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Draft
+    Draft --> Review: Submit
+    Review --> Approved: Different approver + re-auth
+    Approved --> Processing: Person starts payment
+    Processing --> Paid
+    Paid --> [*]
+```
+
+**Engineering decisions worth asking me about**
+
+- **Two layers of tenant isolation:** membership checks first, PostgreSQL row-level security second.
+- **No floating-point money:** every amount is stored and computed in integer paise.
+- **Tamper-evident audit:** append-only, hash-chained log enforced by database triggers.
+- **Sensitive data:** AES-256-GCM for PAN, Aadhaar and bank details, HMAC blind index, key rotation.
+- **Account security:** Argon2id, TOTP 2FA for privileged roles, step-up re-authentication.
+- **Safe AI:** actions are stored proposals that a person confirms; a payslip explanation is discarded if it cites a rupee figure not on the payslip.
+- **Statutory engine:** PF, ESI, Professional Tax, TDS (old and new regime), gratuity, arrears.
+
+<details>
+<summary><b>🔑 Try the demo (seeded data only)</b></summary>
+<br/>
+
+| Role | Email | Password |
+|:--|:--|:--|
+| Manager | `manager@vetanstack.demo` | `VetanStackDemo#2026` |
+| Employee | `employee@vetanstack.demo` | `VetanStackDemo#2026` |
+
+Paid checkout and salary payouts are not active. Please do not enter real personal or bank data.
+
+</details>
+
+**Stack:** `Next.js 15` · `React 19` · `TypeScript` · `PostgreSQL` · `Drizzle ORM` · `Redis` · `Better Auth` · `Gemini` · `Inngest` · `Vitest` · `Playwright` · `Docker`
+
+<br/>
+
+### 2. Support SaaS: multi-tenant AI support platform
 
 > `Mar 2026 – Jul 2026` · Architecture-heavy, cloud-native, production-style
 
@@ -213,7 +220,7 @@ flowchart TD
 
 <br/>
 
-### 2. CoderX: private on-device AI code review
+### 3. CoderX: private on-device AI code review
 
 > `2026` · Built for the **Snapdragon® Multiverse Hackathon**
 
@@ -240,7 +247,7 @@ flowchart TD
 
 <br/>
 
-### 3. NextHire: AI-powered job portal
+### 4. NextHire: AI-powered job portal
 
 > `Aug 2025 – Nov 2025`
 
@@ -268,7 +275,7 @@ flowchart TD
 
 <br/>
 
-### 4. AI Code Companion: GitHub-integrated developer assistant
+### 5. AI Code Companion: GitHub-integrated developer assistant
 
 > [**▶ Live demo**](https://ai-code-companion-v1-web-app.vercel.app/)
 
@@ -301,62 +308,51 @@ Connect a repository and ship with confidence.
 |:--|:--|
 | **Languages** | Java, TypeScript, JavaScript, Python, C#, SQL |
 | **Frontend** | React.js, Next.js, React Native, Tailwind CSS, HTML, CSS, responsive and accessible UI |
-| **Backend** | Spring Boot, J2EE / Java EE, .NET, Node.js, Express.js, FastAPI, REST APIs, Microservices, API-first design, JWT, Prisma |
-| **Databases and search** | PostgreSQL, MongoDB, Redis, SQLite, Qdrant, Elasticsearch / OpenSearch |
-| **AI / GenAI** | LangChain, LlamaIndex, RAG, embeddings, Gemini API, Qwen, on-device / edge inference, vector search, AI agents |
+| **Backend** | Spring Boot, J2EE / Java EE, .NET, Node.js, Express.js, FastAPI, REST APIs, Server Actions, Microservices, API-first design, JWT, Better Auth, Prisma, Drizzle |
+| **Databases and search** | PostgreSQL (RLS), Supabase, pgvector, MongoDB, Redis, SQLite, Qdrant, Elasticsearch / OpenSearch |
+| **AI / GenAI** | LangChain, LlamaIndex, RAG, embeddings, Gemini API, Qwen, on-device / edge inference, vector search, AI agents, SLM fine-tuning (LoRA, QLoRA; currently researching) |
 | **Cloud and DevOps** | AWS (ECS Fargate, RDS, ElastiCache, MSK), Terraform, Docker, Kubernetes, GitHub Actions, CI/CD, IaC |
+| **Testing and security** | Vitest, Playwright, Lighthouse CI, RBAC, 2FA, encryption at rest |
 | **CS fundamentals** | Data structures, algorithms, design patterns, OOP, graphs, dynamic programming, heaps, hashing |
 | **Practices** | Agile / Scrum, code reviews, system design |
 
-### 🗺️ Where I'm strongest
+## 🏆 Competitive programming
 
-```mermaid
-quadrantChart
-    title Skill map (depth vs. how often I use it)
-    x-axis Occasionally --> Daily
-    y-axis Learning --> Strong
-    quadrant-1 Core strengths
-    quadrant-2 Deep, used on demand
-    quadrant-3 Growing
-    quadrant-4 Daily practice
-    TypeScript: [0.88, 0.82]
-    Node and Express: [0.85, 0.80]
-    PostgreSQL: [0.72, 0.74]
-    Redis: [0.66, 0.72]
-    Kafka: [0.50, 0.66]
-    Terraform: [0.45, 0.68]
-    FastAPI: [0.62, 0.70]
-    Java and Spring: [0.55, 0.72]
-    Kubernetes: [0.22, 0.38]
-    System design: [0.35, 0.45]
-```
+| Contest / platform | Result |
+|:--|:--|
+| **ICPC 2026 Online Challenge 1** (powered by Huawei) | Global Rank **1025** |
+| **LeetCode** | Contest Global Rank **874** among 27,000+ participants |
+| **Codeforces** | Rating **1200** |
+| **CodeChef** | DSA Rating **1640** |
+| **Naukri Campus Codequezt #31** | Rank **#441** among 14,000+ participants |
+| **Pardis Technology Olympics 2026** (Tehran) | Rank **#45** of 1,065 in the Algorithm Track qualifier |
+| **Naukri Young Turks 2025** | **96.83 percentile** nationwide |
+| **College hackathon** | 🥉 **3rd place**: Image-Provenance Utility using cryptographic signatures |
 
 ---
 
-## 💼 Experience
+## 👨‍💻 About me
 
-**Web Development Intern · Labmentix** `Aug 2025 – Nov 2025 · Remote`
+I like systems that stay correct under pressure: clear API contracts, tenant-safe data models, event-driven pipelines and reproducible infrastructure.
 
-- Built and deployed a **responsive, mobile-first landing page** with reusable Next.js / React components and Tailwind CSS ([grinning.vercel.app](https://grinning.vercel.app)).
-- Implemented layouts, navigation, product sections and CTA flows; handled component development and cross-device testing independently.
-- Took part in Agile sprint ceremonies and peer code reviews.
-
-**Community and leadership.** Organized coding and technical events with **100 to 200+ participants** as an Unstop Campus Ambassador and event lead. Ranked in the top 10% of my institute for coding and leadership.
-
-### 🛤️ Timeline
+- 🎓 **Education:** B.Tech CSE, Ambalika Institute of Management and Technology (2023 to 2027), based in Lucknow
+- 🌱 **Learning:** system design, Kubernetes, cloud architecture at scale, SLM fine-tuning
+- 🤝 **Open to:** open-source collaboration and hackathon teams
+- 🗓️ **Availability:** full-time entry-level roles after graduating in 2027
 
 ```mermaid
 timeline
     title Build log
     2023 : Started B.Tech CSE
-    2025 : Labmentix web intern
+    2025 : Labmentix web internship
          : NextHire microservices portal
-         : Naukri Young Turks 96.83 percentile
-    2026 : Support SaaS on AWS with Terraform
+    2026 : Support SaaS on AWS
          : CoderX at Snapdragon hackathon
-         : ICPC Online Challenge Global Rank 1025
+         : ICPC Online Challenge Rank 1025
+         : VetanPlus payroll platform
+         : Interning at WaruWenJo and Mantra4Change
     2027 : B.Tech graduation
-         : Targeting entry-level engineering roles
+         : SDE-1 roles
 ```
 
 ---
@@ -366,19 +362,7 @@ timeline
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Suraj854204&theme=tokyonight&hide_border=true&ring=0891b2&fire=06b6d4&currStreakLabel=0891b2&disable_animations=true">
-  <img src="https://streak-stats.demolab.com?user=Suraj854204&theme=default&hide_border=true&ring=0891b2&fire=0891b2&currStreakLabel=0891b2&disable_animations=true" width="600" alt="Contribution streak"/>
-</picture>
-
-</div>
-
-### 🐍 Contribution snake
-
-<div align="center">
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Suraj854204/Suraj854204/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Suraj854204/Suraj854204/output/github-snake.svg">
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Suraj854204/Suraj854204/output/github-snake.svg" width="100%"/>
 </picture>
 
@@ -386,83 +370,9 @@ timeline
 
 ---
 
-## 🎯 Currently
-
-**🔨 Now**
-
-- Hardening Support SaaS (observability, load behaviour)
-- Sharpening DSA for contests
-- Applying to entry-level SWE and backend roles and internships in Noida, Bengaluru, Gurugram, Pune and Hyderabad
-
-**📚 Next**
-
-- Kubernetes hands-on
-- System design deep dives
-- More open-source contributions
-
-**🤝 Let's collaborate on**
-
-- Distributed systems
-- Applied AI and RAG
-- Developer tooling
-- Hackathon teams
-
----
-
-## 📍 Where I want to work
-
-| City | Why it fits |
-|:--|:--|
-| **Bengaluru** | Largest product and startup ecosystem; strong backend, cloud and AI teams |
-| **Hyderabad** | Big engineering centres for product companies and cloud / platform teams |
-| **Pune** | Strong product, SaaS and engineering-services scene |
-| **Noida** | Close to home, dense mix of product companies, startups and global tech centres |
-| **Gurugram** | Product, fintech and consulting-driven tech teams |
-| 🌐 **Remote** | Open to remote-first teams; Ghaziabad also fine |
-
-**Roles I'm targeting:** Software Engineer (entry-level / SDE-1), Backend Engineer, Full-Stack Engineer, Cloud / Platform Engineer (junior), and Applied AI / GenAI Engineer (junior).
-
-**Internships:** SWE, Backend, Full-Stack and AI intern roles, with a path to a full-time offer.
-
----
-
-## 💬 Quick FAQ
-
-<details>
-<summary><b>What kind of role am I best suited for?</b></summary>
-<br/>
-Entry-level backend or full-stack roles (and internships) where I own APIs, data models and deployment, ideally with some AI or infrastructure work.
-</details>
-
-<details>
-<summary><b>Which cities am I open to?</b></summary>
-<br/>
-Noida, Bengaluru, Gurugram, Pune and Hyderabad are my top choices. I'm also open to Ghaziabad and remote roles. I'm currently based in Lucknow.
-</details>
-
-<details>
-<summary><b>When can I start?</b></summary>
-<br/>
-Available for internships now, and for full-time entry-level roles after graduating in 2027.
-</details>
-
-<details>
-<summary><b>Which project best shows my engineering depth?</b></summary>
-<br/>
-Support SaaS: tenant isolation, a Kafka-driven AI pipeline, a custom semantic cache, and a Terraform-provisioned AWS stack deployed through OIDC-based CI.
-</details>
-
-<details>
-<summary><b>How do I prefer to be contacted?</b></summary>
-<br/>
-Email or LinkedIn. Both are linked below.
-</details>
-
----
-
 ## 🤝 Let's connect
 
-I'm actively looking for **entry-level Software Engineering, Backend and Full-Stack roles, and internships** in **Noida, Bengaluru, Gurugram, Pune and Hyderabad** (or remote). If you're building something with distributed systems, applied AI or developer tooling, I'd love to talk.
+I'm actively looking for **SDE-1, Backend and Full-Stack roles (2027), and internships** in **Noida, Bengaluru, Gurugram, Pune and Hyderabad** (or remote). If you're building something with distributed systems, applied AI or developer tooling, I'd love to talk.
 
 <div align="center">
 
