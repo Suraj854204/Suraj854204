@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b3a6e,100:0891b2&height=220&section=header&text=Suraj%20Kumar%20Singh&fontSize=46&fontColor=f8fafc&fontAlignY=38&animation=fadeIn&desc=Backend-Focused%20Software%20Engineer%20%C2%B7%20Cloud%20%C2%B7%20Applied%20AI&descAlignY=60&descSize=16&descColor=bae6fd" width="100%" alt="Suraj Kumar Singh: Backend-Focused Software Engineer, Cloud and Applied AI"/>
 
 <a href="https://github.com/Suraj854204">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=540&height=50&lines=Full+Stack+Developer+Intern+%40+WaruWenJo;Product+Engineering+Intern+%40+Mantra4Change;Building+multi-tenant+platforms;RAG+%C2%B7+Semantic+Caching+%C2%B7+Kafka+%C2%B7+Terraform;Qwen3-4B+on+a+Snapdragon+NPU;ICPC+2026+Global+Rank+1025;2027+graduate+%C2%B7+Open+to+SDE-1+roles;Noida+%C2%B7+Bengaluru+%C2%B7+Gurugram+%C2%B7+Pune+%C2%B7+Hyderabad" alt="Typing animation: building multi-tenant AI platforms, RAG, Kafka, Terraform, open to entry-level roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=540&height=50&lines=Full+Stack+Developer+Intern+%40+WaruWenJo;Product+Engineering+Intern+%40+Mantra4Change;Intern+%40+Nexvia;Building+multi-tenant+platforms;RAG+%C2%B7+Semantic+Caching+%C2%B7+Kafka+%C2%B7+Terraform;Qwen3-4B+on+a+Snapdragon+NPU;ICPC+2026+Global+Rank+1025;2027+graduate+%C2%B7+Open+to+SDE-1+roles;Noida+%C2%B7+Bengaluru+%C2%B7+Gurugram+%C2%B7+Pune+%C2%B7+Hyderabad" alt="Typing animation: building multi-tenant AI platforms, RAG, Kafka, Terraform, open to entry-level roles"/>
 </a>
 
 <br/>
@@ -12,7 +12,7 @@
 <a href="mailto:surajkumar854000@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://leetcode.com/CodeSurajX"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://suraj-portfolio-omega-five.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://payflow-five-nu.vercel.app/"><img src="https://img.shields.io/badge/VetanPlus-Live%20Demo-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="VetanPlus live demo"/></a>
+<a href="https://payflow-five-nu.vercel.app/"><img src="https://img.shields.io/badge/VetanStack-Live%20Demo-1D4ED8?style=for-the-badge&logo=vercel&logoColor=white" alt="VetanStack live demo"/></a>
 
 <br/>
 
@@ -27,12 +27,12 @@
 
 ## 🧭 Recruiter TL;DR (30 seconds)
 
-**Backend-focused full-stack engineer, B.Tech CSE 2027**, currently interning at two places and building production-style multi-tenant systems with security, testing and applied AI.
+**Backend-focused full-stack engineer, B.Tech CSE 2027**, with internships at WaruWenJo, Mantra4Change and Nexvia, building production-style multi-tenant systems with security, testing and applied AI.
 
 | | |
 |:--|:--|
-| 💼 **Now** | Full Stack Developer Intern at **WaruWenJo** · Full-Stack Product Engineering Intern at **Mantra4Change** |
-| 🚀 **Flagship** | [**VetanPlus**](https://github.com/Suraj854204/VetanPlus): Indian payroll and HR platform · 68 tables with row-level security · 1,100+ tests |
+| 💼 **Internships** | **WaruWenJo** (Full Stack) · **Mantra4Change** (Product Engineering) · **Nexvia** |
+| 🚀 **Flagship** | [**VetanStack**](https://github.com/Suraj854204/VetanPlus): Indian payroll and HR platform · 68 tables with row-level security · 1,100+ tests |
 | 🏆 **Problem solving** | ICPC 2026 Online Challenge 1 Global Rank **1025** · **2,000+** problems across 4 platforms |
 | 🎯 **Looking for** | SDE-1 / Backend / Full-Stack roles (2027) and internships |
 | 📍 **Cities** | Noida · Bengaluru · Gurugram · Pune · Hyderabad · Remote |
@@ -61,6 +61,9 @@
 - Contributing to education and innovation-focused technology initiatives and feature engineering.
 - Researching **Small Language Model** fine-tuning (`LoRA`, `QLoRA`) and domain-specific dataset sourcing.
 
+### Intern · Nexvia
+<!-- Add your role title, dates and 2-3 bullet points here -->
+
 ### Web Development Intern · Labmentix
 `Aug 2025 – Nov 2025 · Remote`
 
@@ -75,13 +78,13 @@
 
 | Project | What it is | Highlight |
 |:--|:--|:--|
-| [**VetanPlus**](https://github.com/Suraj854204/VetanPlus) | Payroll and HR SaaS | Maker-checker payroll, Postgres RLS, hash-chained audit |
+| [**VetanStack**](https://github.com/Suraj854204/VetanPlus) | Payroll and HR SaaS | Maker-checker payroll, Postgres RLS, hash-chained audit |
 | **Support SaaS** | Multi-tenant AI support on AWS | Terraform, Kafka, Java semantic cache |
 | **CoderX** | On-device AI code review | Code never leaves the machine |
 | **NextHire** | AI job portal | 5 microservices, 4 AI tools |
 | [**AI Code Companion**](https://ai-code-companion-v1-web-app.vercel.app/) | Developer assistant | GitHub integration, AI review |
 
-### ⭐ 1. VetanPlus (VetanStack): payroll where machines prepare and humans approve
+### ⭐ 1. VetanStack: payroll where machines prepare and humans approve
 
 <div align="center">
 
@@ -99,8 +102,8 @@ Statutory Indian payroll, attendance, leave, tax and compliance in one multi-ten
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/Suraj854204/VetanPlus/main/docs/screenshots/demo-dashboard.png" alt="VetanPlus company dashboard"/></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/Suraj854204/VetanPlus/main/docs/screenshots/tax-declarations.png" alt="VetanPlus old versus new tax regime comparison"/></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/Suraj854204/VetanPlus/main/docs/screenshots/demo-dashboard.png" alt="VetanStack company dashboard"/></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/Suraj854204/VetanPlus/main/docs/screenshots/tax-declarations.png" alt="VetanStack old versus new tax regime comparison"/></td>
 </tr>
 </table>
 
@@ -139,6 +142,48 @@ stateDiagram-v2
 - **Account security:** Argon2id, TOTP 2FA for privileged roles, step-up re-authentication.
 - **Safe AI:** actions are stored proposals that a person confirms; a payslip explanation is discarded if it cites a rupee figure not on the payslip.
 - **Statutory engine:** PF, ESI, Professional Tax, TDS (old and new regime), gratuity, arrears.
+
+#### 🔬 Advanced deep dive
+
+**Every change takes the same guarded path**
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant U as User
+    participant S as Server Action
+    participant C as Context
+    participant D as PostgreSQL with RLS
+    U->>S: Request
+    S->>C: Resolve session, membership, role
+    C-->>S: Tenant context
+    S->>S: Permission check and Zod validation
+    S->>D: Set tenant inside a transaction
+    S->>D: Business change and hash-chained audit entry
+    D-->>S: Both commit, or neither
+    S-->>U: Result
+```
+
+**AI proposes, a person decides**
+
+```mermaid
+flowchart LR
+    Q["Request"] --> G["Guardrails and<br/>PII masking"]
+    G --> M["Gemini or<br/>fallback engine"]
+    M -->|read| T["Permission-scoped<br/>read-only tools"]
+    M -->|change| P["Stored proposal<br/>15 min expiry"]
+    P --> C{"Person<br/>confirms?"}
+    C -->|yes| X["Domain checks<br/>and audit"]
+    C -->|no| N["Nothing changes"]
+```
+
+| Area | How it is handled |
+|:--|:--|
+| **Reliability** | Events written in the same transaction as the business change; dedupe keys and retries |
+| **Webhooks** | HMAC-SHA256 signed, timestamp window, retries with backoff |
+| **Fail closed** | Production requires Redis; payments refuse to run without credentials |
+| **Quality gates** | Zero-warning lint, strict TypeScript, Prettier, coverage thresholds in the CI config |
+| **Testing** | 1,100+ unit and PostgreSQL integration tests, Playwright smoke flows |
 
 <details>
 <summary><b>🔑 Try the demo (seeded data only)</b></summary>
@@ -349,11 +394,23 @@ timeline
     2026 : Support SaaS on AWS
          : CoderX at Snapdragon hackathon
          : ICPC Online Challenge Rank 1025
-         : VetanPlus payroll platform
-         : Interning at WaruWenJo and Mantra4Change
+         : VetanStack payroll platform
+         : Internships at WaruWenJo and Mantra4Change
     2027 : B.Tech graduation
          : SDE-1 roles
 ```
+
+---
+
+## 🧠 How I engineer
+
+| Principle | Where I applied it |
+|:--|:--|
+| **Isolate tenants in depth** | VetanStack: RBAC plus row-level security. Support SaaS: org-scoped vectors |
+| **Keep humans on risky actions** | VetanStack approvals and AI proposals; CoderX human-in-the-loop review |
+| **Do less repeated work** | Support SaaS semantic cache; CoderX diff-hash review cache |
+| **Protect private data** | CoderX on-device inference; VetanStack field-level encryption |
+| **Make infrastructure reproducible** | Support SaaS: Terraform with GitHub Actions OIDC |
 
 ---
 
