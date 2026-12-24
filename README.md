@@ -368,6 +368,21 @@ Connect a repository and ship with confidence.
 
 ## 🏆 Competitive programming
 
+<div align="center">
+
+<a href="https://leetcode.com/CodeSurajX">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/CodeSurajX?theme=dark&font=JetBrains%20Mono&ext=heatmap">
+  <img src="https://leetcard.jacoblin.cool/CodeSurajX?theme=light&font=JetBrains%20Mono&ext=heatmap" width="600" alt="LeetCode solved problems and activity heatmap"/>
+</picture>
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Solved-2000%2B_across_4_platforms-22c55e?style=for-the-badge&labelColor=0f172a" alt="2000 plus problems solved across 4 platforms"/>
+
+</div>
+
 | Contest / platform | Result |
 |:--|:--|
 | **ICPC 2026 Online Challenge 1** (powered by Huawei) | Global Rank **1025** |
