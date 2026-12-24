@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0b3a6e,100:0891b2&height=220&section=header&text=Suraj%20Kumar%20Singh&fontSize=46&fontColor=f8fafc&fontAlignY=38&animation=fadeIn&desc=Backend-Focused%20Software%20Engineer%20%C2%B7%20Cloud%20%C2%B7%20Applied%20AI&descAlignY=60&descSize=16&descColor=bae6fd" width="100%" alt="Suraj Kumar Singh: Backend-Focused Software Engineer, Cloud and Applied AI"/>
 
 <a href="https://github.com/Suraj854204">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=540&height=50&lines=Full+Stack+Developer+Intern+%40+WaruWenJo;Product+Engineering+Intern+%40+Mantra4Change;Intern+%40+Nexvia;Building+multi-tenant+platforms;RAG+%C2%B7+Semantic+Caching+%C2%B7+Kafka+%C2%B7+Terraform;Qwen3-4B+on+a+Snapdragon+NPU;ICPC+2026+Global+Rank+1025;2027+graduate+%C2%B7+Open+to+SDE-1+roles;Noida+%C2%B7+Bengaluru+%C2%B7+Gurugram+%C2%B7+Pune+%C2%B7+Hyderabad" alt="Typing animation: building multi-tenant AI platforms, RAG, Kafka, Terraform, open to entry-level roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=540&height=50&lines=Full+Stack+Developer+Intern+%40+WaruWenJo;Product+Engineering+Intern+%40+Mantra4Change;Full+Stack+Intern+%40+Nexvia;AI+Evaluation+Intern+%40+Mercor;Building+multi-tenant+platforms;RAG+%C2%B7+Semantic+Caching+%C2%B7+Kafka+%C2%B7+Terraform;Qwen3-4B+on+a+Snapdragon+NPU;ICPC+2026+Global+Rank+1025;2027+graduate+%C2%B7+Open+to+SDE-1+roles;Noida+%C2%B7+Bengaluru+%C2%B7+Gurugram+%C2%B7+Pune+%C2%B7+Hyderabad" alt="Typing animation: building multi-tenant AI platforms, RAG, Kafka, Terraform, open to entry-level roles"/>
 </a>
 
 <br/>
@@ -27,11 +27,11 @@
 
 ## 🧭 Recruiter TL;DR (30 seconds)
 
-**Backend-focused full-stack engineer, B.Tech CSE 2027**, with internships at WaruWenJo, Mantra4Change and Nexvia, building production-style multi-tenant systems with security, testing and applied AI.
+**Backend-focused full-stack engineer, B.Tech CSE 2027**, with internships at WaruWenJo, Mantra4Change, Nexvia, Mercor and Labmentix, building production-style multi-tenant systems with security, testing and applied AI.
 
 | | |
 |:--|:--|
-| 💼 **Internships** | **WaruWenJo** (Full Stack) · **Mantra4Change** (Product Engineering) · **Nexvia** |
+| 💼 **Internships** | **WaruWenJo** (Full Stack) · **Mantra4Change** (Product Engineering) · **Nexvia** (Full Stack) · **Mercor** (AI Evaluation) |
 | 🚀 **Flagship** | [**VetanStack**](https://github.com/Suraj854204/VetanPlus): Indian payroll and HR platform · 68 tables with row-level security · 1,100+ tests |
 | 🏆 **Problem solving** | ICPC 2026 Online Challenge 1 Global Rank **1025** · **2,000+** problems across 4 platforms |
 | 🎯 **Looking for** | SDE-1 / Backend / Full-Stack roles (2027) and internships |
@@ -45,30 +45,35 @@
 
 ---
 
-## 💼 Experience
+## 💼 Engineering Experience
 
-### Full Stack Developer Intern · WaruWenJo
+### 1. Full Stack Developer Intern · WaruWenJo
 `Dec 2026 – Present`
 
-- Upgrading production features on [waruwenjo.com](https://waruwenjo.com).
-- Architecting and integrating **SignuDoc**, a digital e-signature module inside the Medical CRM.
-- Migrating lead workflows to **Supabase PostgreSQL** with row-level security, Edge Functions and storage buckets.
-- Conducting functional, UI/UX and security QA audits.
+- **Core engineering:** Architecting and integrating the **SignuDoc** document-creation and digital e-signature module inside the production Medical CRM, alongside upgrading customer-facing workflows on [waruwenjo.com](https://waruwenjo.com).
+- **Database and migration:** Migrated Medical Leads stage workflows from browser `localStorage` to **Supabase PostgreSQL** to enforce persistent, relational data integrity and multi-stage tracking.
+- **Quality and security:** Executing end-to-end functional, UI/UX and security QA audits, optimizing lead payloads while preserving full records in the database and hardening mandatory field validation.
 
-### Full-Stack Product Engineering Intern · Mantra4Change (Tech Mantra)
+### 2. Full-Stack Product Engineering Intern · Mantra4Change (Tech Mantra)
 `Dec 2026 – Mar 2027 · Remote`
 
-- Contributing to education and innovation-focused technology initiatives and feature engineering.
-- Researching **Small Language Model** fine-tuning (`LoRA`, `QLoRA`) and domain-specific dataset sourcing.
+- **Product engineering:** Collaborating with engineering leads on education and innovation-focused technology initiatives, translating user perspectives into production feature design.
+- **Applied AI research:** Researching **Small Language Model** fine-tuning pipelines (`LoRA`, `QLoRA`) and domain-specific dataset sourcing strategies for low-cost, domain-adapted education tooling.
 
-### Intern · Nexvia
-<!-- Add your role title, dates and 2-3 bullet points here -->
+### 3. Full Stack Development Intern · Nexvia Software Technologies
+`Oct 2026 – Dec 2026`
 
-### Web Development Intern · Labmentix
+- **Full-stack delivery:** Engineered responsive frontend interfaces and RESTful backend APIs using **Next.js 14, React, TypeScript, Tailwind CSS, Node.js, Express.js and PostgreSQL**.
+
+### 4. AI Evaluation Intern (Contract) · Mercor.io Corporation
+`Oct 2026 – Dec 2026 · Remote`
+
+- **Technical evaluation:** Authored, reviewed and benchmarked technical content, AI prompt responses and engineering documentation to improve model reasoning accuracy and output quality.
+
+### 5. Web Development Intern · Labmentix
 `Aug 2025 – Nov 2025 · Remote`
 
-- Built and deployed a responsive, mobile-first landing page with Next.js, React and Tailwind CSS ([grinning.vercel.app](https://grinning.vercel.app)).
-- Handled component development and cross-device testing; joined Agile sprint ceremonies and peer code reviews.
+- **Frontend shipping:** Built and deployed **Searchbook**, a responsive web application on **Vercel** using **Next.js 14, React and Tailwind CSS** across iterative Agile sprints.
 
 **Community:** organized coding and technical events with **100 to 200+ participants** as an Unstop Campus Ambassador and event lead. Ranked in the top 10% of my institute for coding and leadership.
 
@@ -395,6 +400,7 @@ timeline
          : CoderX at Snapdragon hackathon
          : ICPC Online Challenge Rank 1025
          : VetanStack payroll platform
+         : Internships at Nexvia and Mercor
          : Internships at WaruWenJo and Mantra4Change
     2027 : B.Tech graduation
          : SDE-1 roles
